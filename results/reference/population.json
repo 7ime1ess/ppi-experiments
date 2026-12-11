@@ -1,0 +1,18 @@
+[
+  {
+    "dataset": "diabetes",
+    "n_total": 442,
+    "n_train": 132,
+    "n_pool": 310,
+    "target": 152.89354838709679,
+    "label_definition": "progression one year after baseline"
+  },
+  {
+    "dataset": "breast_cancer",
+    "n_total": 569,
+    "n_train": 170,
+    "n_pool": 399,
+    "target": 0.6215538847117794,
+    "label_definition": "1=benign, 0=malignant; sampling-pool proportion only"
+  }
+]

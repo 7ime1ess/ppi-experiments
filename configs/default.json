@@ -1,0 +1,10 @@
+{
+  "datasets": ["diabetes", "breast_cancer"],
+  "n_labeled": [20, 50, 100],
+  "unlabeled_multiplier": 10,
+  "replicates": 2000,
+  "alpha": 0.05,
+  "train_fraction": 0.3,
+  "seed_split": 20261130,
+  "seed_draws": 151500
+}

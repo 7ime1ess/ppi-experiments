@@ -1,0 +1,12 @@
+{
+  "description": "Selected unchanged numerical summaries from a completed fixed empirical-population experiment; same-distribution scenario only.",
+  "cells": 18,
+  "replicates_per_condition": 2000,
+  "method_name_mapping": {
+    "ppi_pp_official": "ppi_pp"
+  },
+  "original_summary_sha256": "3cc517c759037fe023987eeb822348683ccdb2f91dcc4f235e22afbc11f2afdb",
+  "upstream_repository": "https://github.com/aangelopoulos/ppi_py",
+  "upstream_commit": "3d1f0c668444907b39bd045cb9dd38e479ce7dd6",
+  "scope": "Two fixed model splits, six sample-size conditions, three methods; no population-level validation."
+}
